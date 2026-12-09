@@ -1,0 +1,15 @@
+.Project .ProjectContent .MainContent .annoSketchStudyInterfaces {
+    .ImageBox:last-child {
+        grid-column: auto;
+        width: 100%;
+    }
+
+    img {
+        display: block;
+        height: auto;
+    }
+
+    figcaption {
+        margin-top: 0.5rem;
+    }
+}

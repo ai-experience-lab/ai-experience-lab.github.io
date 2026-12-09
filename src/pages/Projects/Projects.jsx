@@ -16,6 +16,13 @@ import wrighthere from "../../images/project_photo/wrighthere.png";
 import LIGS from "../../images/project_photo/LIGS.png";
 import stat_cover from "../../images/project_photo/stat_cover.jpg";
 import multiAgentCoordination from "../../images/project_photo/multi-agent-coordination.png";
+import annoSketch from "../Project/AnnoSketch/sketch-metadata.jpg";
+import masAuthoringPipeline from "../Project/MasForDataVisualization/authoring-pipeline.jpg";
+import transcendentContact from "../../images/project_photo/transcendent-contact.jpg";
+import employeeAiSkillsAssessment from "../../images/project_photo/employee-ai-skills-assessment.jpg";
+import futureEducationAiResearchCenter from "../../images/project_photo/future-education-ai-research-center.jpg";
+import carbonAccountingAgent from "../../images/project_photo/carbon-accounting-agent.jpg";
+import dohwaGreenhouse from "../../images/project_photo/dohwa-greenhouse.jpg";
 
 
 import "./Projects.scss";
@@ -42,7 +49,100 @@ function Projects() {
             <span className="time"><b>Research</b> &middot; NeurIPS 2026 Workshops</span>
           </div>
         </li>
+        <li className="project">
+          <div className="image">
+            <a href="#/project/TranscendentContact">
+              <img src={transcendentContact} style={{ objectPosition: "center" }} alt="Transcendent Contact project video thumbnail" />
+            </a>
+          </div>
+          <div className="title">
+            <a href="#/project/TranscendentContact">
+              Transcendent Contact: Expanding Creative Agency Through AI Hallucination
+            </a>
+            <span className="time"><b>ID503 Design Project</b> &middot; NeurIPS 2026 Creative AI Track</span>
+          </div>
+        </li>
+        <li className="project">
+          <div className="image">
+            <img src={employeeAiSkillsAssessment} alt="Illustration of an employee using an AI tool alongside an assessment checklist" />
+          </div>
+          <div className="title">
+            Workplace AI Skills Assessment
+            <span className="time"><b>Industry Project</b> &middot; Elice and Hyundai Motor Company</span>
+          </div>
+        </li>
+        <li className="project">
+          <div className="image">
+            <img src={futureEducationAiResearchCenter} alt="Illustration of a teacher and students using a tablet in a classroom" />
+          </div>
+          <div className="title">
+            Future Education AI Research Center (미래교육AI연구센터)
+            <span className="time"><b>Planned Collaboration</b> &middot; Daejeon Metropolitan Office of Education</span>
+          </div>
+        </li>
+        <li className="project">
+          <div className="image">
+            <a href="#/project/Skulpt"><img src={skulpt} style={{ "objectPosition": "center center" }} alt="" />
+            </a>
+          </div>
+          <div className="title">
+            <a href="#/project/Skulpt">SKULPT: Facial Reconstruction from Human Skull
+            </a>
+            <span className="time"><b>Research</b> &middot; CVPR workshop</span>
+          </div>
+        </li>
+        <li className="project">
+          <div className="image">
+            <a href="#/project/CarbonAccountingAgent">
+              <img src={carbonAccountingAgent} alt="Illustration of a carbon emissions dashboard with an AI assistant" />
+            </a>
+          </div>
+          <div className="title">
+            <a href="#/project/CarbonAccountingAgent">Carbon Accounting Agent (탄소회계 에이전트)</a>
+            <span className="time"><b>Government-Funded R&amp;D</b> &middot; 2PM Lab</span>
+          </div>
+        </li>
+        <li className="project">
+          <div className="image">
+            <a href="#/project/DohwaBim">
+              <img src={dohwaGreenhouse} style={{ objectPosition: "center" }} alt="Rows of tomato plants inside a greenhouse" />
+            </a>
+          </div>
+          <div className="title">
+            <a href="#/project/DohwaBim">Evaluation Framework for Smart Farm Management</a>
+            <span className="time"><b>Government-Funded R&amp;D</b> &middot; Dohwa Engineering</span>
+          </div>
+        </li>
+        <li className="project">
+          <div className="image">
+            <a href="#/project/MasForDataVisualization">
+              <img src={masAuthoringPipeline} style={{ objectPosition: "26% center" }} alt="L3 Generator and Validator in the chart authoring pipeline" />
+            </a>
+          </div>
+          <div className="title">
+            <a href="#/project/MasForDataVisualization">Multi-Agent System for Data Visualization and Chart Captioning</a>
+            <span className="time"><b>Research</b> &middot; Data Visualization</span>
+          </div>
+        </li>
+        <li className="project">
+          <div className="image">
+            <a href="#/project/AnnoSketch">
+              <span className="annoSketchThumbnail">
+                <img src={annoSketch} alt="Hand-drawn annotations on a stacked bar chart" />
+              </span>
+            </a>
+          </div>
+          <div className="title">
+            <a href="#/project/AnnoSketch">AnnoSketch: Collecting and Evaluating Human Sketches for MLLM-Assisted Chart Annotation</a>
+            <span className="time"><b>Research</b> &middot; Data Visualization</span>
+          </div>
+        </li>
+      </ul>
 
+      {/*  PAST PROJECTS ------------------------------------------------------------------------ */}
+
+      <h3>Past Projects</h3>
+      <ul className="projectList">
         <li className="project">
           <div className="image">
             <a href="#/project/STAT">
@@ -102,18 +202,6 @@ function Projects() {
 
         <li className="project">
           <div className="image">
-            <a href="#/project/Skulpt"><img src={skulpt} style={{ "objectPosition": "center center" }} alt="" />
-            </a>
-          </div>
-          <div className="title">
-            <a href="#/project/Skulpt">SKULPT: Facial Reconstruction from Human Skull
-            </a>
-            <span className="time"><b>Research</b> &middot; CVPR workshop</span>
-          </div>
-        </li>
-
-        <li className="project">
-          <div className="image">
             <a href="#/project/Gaze2Prompt"><img src={gaze} alt="" /></a>
           </div>
           <div className="title">
@@ -156,12 +244,7 @@ function Projects() {
             <span className="time"><b>Research</b> &middot; CHI LbW</span>
           </div>
         </li>
-      </ul>
 
-      {/*  PAST PROJECTS ------------------------------------------------------------------------ */}
-
-      <h3>Past Projects</h3>
-      <ul className="projectList">
         <li className="project">
           <div className="image">
             <a href="#/project/IITP"><img src={iitp} alt="" />

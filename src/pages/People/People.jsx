@@ -148,27 +148,19 @@ function People() {
             syunji@kaist.ac.kr
           </div>
         </li>
-      </ul>
-
-      <h3>Undergraduate Interns</h3>
-      <ul className="people_list">
         <li>
           <a><img src={jungwonpark_image} alt="jungwonpark_image" /></a>
           <div className="name kr">박정원</div>
           <div className="name">Jung Won Park</div>
-          <div className="role">Intern
-          </div>
+          <div className="role">Master Student</div>
           <div className="website">
             <a href="https://siwon.it.kr" target='_blank' rel="noreferrer">website</a>
           </div>
         </li>
-        <li>
-          <a><img src={subincho_image} alt="subincho_image" /></a>
-          <div className="name kr">조수빈</div>
-          <div className="name">Subin Cho</div>
-          <div className="role">Intern
-          </div>
-        </li>
+      </ul>
+
+      <h3>Undergraduate Interns</h3>
+      <ul className="people_list">
         <li>
           <a><img src={minseo_image} alt="minseo_image" /></a>
           <div className="name kr">임민서</div>
@@ -186,9 +178,20 @@ function People() {
             <a href="https://leejunyeop.vercel.app" target='_blank' rel="noreferrer">website</a>
           </div>
         </li>
+        <li>
+          <a><img src={jaywoong_image} alt="jaywoong_image" /></a>
+          <div className="name kr">정재웅</div>
+          <div className="name">Jaywoong Jeong</div>
+          <div className="role">Intern
+          </div>
+          <div className="website">
+            <a href="https://www.jaywoong.me" target='_blank' rel="noreferrer">website</a>
+          </div>
+        </li>
       </ul>
 
       <h3>Alumni</h3>
+      <h4 className="alumniGroupTitle">Former Master Students</h4>
       <ul className="people_list">
         <li>
           <img src={joohyoungpark_image} alt="joohyoung_image" />
@@ -256,7 +259,15 @@ function People() {
           </div>
         </li>
       </ul>
+
+      <h4 className="alumniGroupTitle">Former Undergraduate Interns</h4>
       <ul className="people_list">
+        <li>
+          <a><img src={subincho_image} alt="subincho_image" /></a>
+          <div className="name kr">조수빈</div>
+          <div className="name">Subin Cho</div>
+          <div className="role">Master student @ KAIST</div>
+        </li>
         <li>
           <img src={seunghobaek_image} alt="seungho_image" />
           <div className="name kr">백승호</div>
@@ -331,16 +342,6 @@ function People() {
           <div className="name kr">류이채</div>
           <div className="name">Ihchae Ryu</div>
           <div className="role">Intern 2024
-          </div>
-        </li>
-        <li>
-          <a><img src={jaywoong_image} alt="jaywoong_image" /></a>
-          <div className="name kr">정재웅</div>
-          <div className="name">Jaywoong Jeong</div>
-          <div className="role">Intern 2025
-          </div>
-          <div className="website">
-            <a href="https://www.jaywoong.me" target='_blank' rel="noreferrer">website</a>
           </div>
         </li>
         <li>

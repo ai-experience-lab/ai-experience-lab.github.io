@@ -17,6 +17,11 @@ import Maehwasoo from "./Maehwasoo/Maehwasoo";
 import Korail from "./Korail/Korail";
 import STAT from "./STAT/STAT";
 import MultiAgentCoordination from "./MultiAgentCoordination/MultiAgentCoordination";
+import TranscendentContact from "./TranscendentContact/TranscendentContact";
+import AnnoSketch from "./AnnoSketch/AnnoSketch";
+import MasForDataVisualization from "./MasForDataVisualization/MasForDataVisualization";
+import DohwaBim from "./DohwaBim/DohwaBim";
+import CarbonAccountingAgent from "./CarbonAccountingAgent/CarbonAccountingAgent";
 
 import "./Project.scss";
 
@@ -40,6 +45,11 @@ function Project() {
         "Maehwasoo": <Maehwasoo/>,
         "STAT": <STAT/>,
         "MultiAgentCoordination": <MultiAgentCoordination/>,
+        "TranscendentContact": <TranscendentContact/>,
+        "AnnoSketch": <AnnoSketch/>,
+        "MasForDataVisualization": <MasForDataVisualization/>,
+        "DohwaBim": <DohwaBim/>,
+        "CarbonAccountingAgent": <CarbonAccountingAgent/>,
     }
     const props = pageProps[pid] || <div className="Project">Project not found</div>;
     return (

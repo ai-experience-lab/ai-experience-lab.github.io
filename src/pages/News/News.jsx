@@ -20,6 +20,13 @@ function News() {
         <table className="newsTable">
           <tbody>
             <tr>
+              <td className="newsDate">Dec. 2026</td>
+              <td>
+                <b>Donggun Lee</b> (M.S. student), <b>Jaywoong Jeong</b>, and <b>Junyeop Lee</b> (both undergraduate interns) were selected for research grants from the <b>TaeJae Research Foundation</b>.
+                Donggun will receive KRW 20 million, and Jaywoong and Junyeop will each receive KRW 10 million. Congratulations to all three!
+              </td>
+            </tr>
+            <tr>
               <td className="newsDate">Oct. 2026</td>
               <td>
                 Two works from our lab were accepted to <b>NeurIPS 2026</b>:
