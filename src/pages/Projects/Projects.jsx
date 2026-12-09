@@ -16,7 +16,7 @@ import wrighthere from "../../images/project_photo/wrighthere.png";
 import LIGS from "../../images/project_photo/LIGS.png";
 import stat_cover from "../../images/project_photo/stat_cover.jpg";
 import multiAgentCoordination from "../../images/project_photo/multi-agent-coordination.png";
-import annoSketch from "../Project/AnnoSketch/sketch-metadata.jpg";
+import annoSketch from "../Project/AnnoSketch/thumbnail.jpg";
 import masAuthoringPipeline from "../Project/MasForDataVisualization/authoring-pipeline.jpg";
 import transcendentContact from "../../images/project_photo/transcendent-contact.jpg";
 import employeeAiSkillsAssessment from "../../images/project_photo/employee-ai-skills-assessment.jpg";
@@ -116,7 +116,7 @@ function Projects() {
         <li className="project">
           <div className="image">
             <a href="#/project/MasForDataVisualization">
-              <img src={masAuthoringPipeline} style={{ objectPosition: "26% center" }} alt="L3 Generator and Validator in the chart authoring pipeline" />
+              <img className="masPipelineThumbnail" src={masAuthoringPipeline} alt="L3 Generator and Validator in the chart authoring pipeline" />
             </a>
           </div>
           <div className="title">
@@ -127,9 +127,7 @@ function Projects() {
         <li className="project">
           <div className="image">
             <a href="#/project/AnnoSketch">
-              <span className="annoSketchThumbnail">
-                <img src={annoSketch} alt="Hand-drawn annotations on a stacked bar chart" />
-              </span>
+              <img className="annoSketchThumbnail" src={annoSketch} alt="Hand-drawn annotations on a line chart of strategic initiative adoption rates" />
             </a>
           </div>
           <div className="title">

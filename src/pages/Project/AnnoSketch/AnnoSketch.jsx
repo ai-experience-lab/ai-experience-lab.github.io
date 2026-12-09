@@ -13,7 +13,7 @@ function AnnoSketch() {
         <div className="Subtitle">Collecting and Evaluating Human Sketches for MLLM-Assisted Chart Annotation</div>
       </div>
 
-      <div className="MainContent">
+      <div className="MainContent annoSketchContent">
         <div className="halfColumn">
           <h3>Drawing What a Chart Should Emphasize</h3>
           <p>
@@ -28,7 +28,7 @@ function AnnoSketch() {
           </p>
         </div>
 
-        <div className="chartImages annoSketchStudyInterfaces">
+        <div className="annoSketchStudyInterfaces">
           <figure className="ImageBox">
             <img src={drawingInterface} alt="Drawing tools above the chart that participants annotated after reading a caption" />
             <figcaption><strong>A. Drawing interface.</strong> Authors sketched highlights directly on the chart.</figcaption>

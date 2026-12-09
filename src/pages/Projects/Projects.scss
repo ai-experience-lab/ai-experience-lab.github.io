@@ -48,31 +48,26 @@
                     transition: transform 0.3s ease;
                 }
 
+                .masPipelineThumbnail,
                 .annoSketchThumbnail {
+                    box-sizing: border-box;
                     display: block;
-                    position: relative;
-                    aspect-ratio: 1 / 1;
-                    overflow: hidden;
+                    background: white;
+                }
 
-                    img {
-                        // Fill the square with the chart area of the source figure.
-                        position: absolute;
-                        top: 50%;
-                        left: 50%;
-                        width: 390%;
-                        aspect-ratio: auto;
-                        transform: translate(-28.4%, -61.5%);
-                        transform-origin: 28.4% 61.5%;
-                    }
+                .masPipelineThumbnail {
+                    padding: 9% 0 7%;
+                    object-position: 27% center;
+                }
+
+                .annoSketchThumbnail {
+                    padding: 10px 0;
+                    object-position: center;
                 }
 
                 &:hover {
                     img {
                         transform: scale(1.02);
-                    }
-
-                    .annoSketchThumbnail img {
-                        transform: translate(-28.4%, -61.5%) scale(1.02);
                     }
                 }
             }
