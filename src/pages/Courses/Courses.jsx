@@ -26,7 +26,7 @@ function Courses() {
           This course explores how to design and evaluate data-driven AI systems. Students learn how foundation models, retrieval, memory, AI agents, and multimodal inputs work together in a service. Through hands-on exercises and prototyping, they examine trade-offs in reliability, latency, cost, and user experience.
         </p>
         <p>
-          <a href="https://id40018.web.app/" target="_blank" rel="noreferrer">Course website, schedule, and assignments</a>
+          <a className="courseWebsite" href="https://id40018.web.app/" target="_blank" rel="noreferrer">Course website, schedule, and assignments</a>
         </p>
 
         <h3>ID503 Design Project 1

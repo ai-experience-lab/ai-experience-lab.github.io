@@ -44,7 +44,7 @@ function News() {
                         <i>"Human-Grounded Representations for Neuro-Symbolic Monitoring of Multi-Agent Coordination"</i>, accepted to the <a href="https://nemo.semantic.review/" target="_blank" rel="noreferrer"><b>NEmo Workshop</b></a>.
                       </li>
                       <li>
-                        <i>"Same Behavior, Different Feedback: Interpreting Multi-Agent Coordination Beyond Performance Metrics"</i>, accepted to the <a href="https://iab-agents.github.io/" target="_blank" rel="noreferrer"><b>1st Workshop on Interpreting Agent Behavior (IAB)</b></a>.
+                        <i>"Same Behavior, Different Feedback: Interpreting Multi-Agent Coordination Beyond Performance Metrics"</i>, accepted to the <a href="https://iab-agents.github.io/" target="_blank" rel="noreferrer"><b>1st Workshop on Interpreting Agent Behavior (IAB)</b></a> and selected for an <b>oral presentation</b> as one of the top 8 of 128 submissions.
                       </li>
                     </ul>
                   </li>

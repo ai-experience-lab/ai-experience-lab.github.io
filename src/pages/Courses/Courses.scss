@@ -27,6 +27,15 @@
         padding-left: 2rem;
     }
 
+    .courseWebsite {
+        color: #747474;
+        font-weight: 500;
+
+        &:hover, &:focus-visible {
+            color: #1a6f9c;
+        }
+    }
+
     div.class_year {
         margin-left: 40px;
         margin-right: 40px;
