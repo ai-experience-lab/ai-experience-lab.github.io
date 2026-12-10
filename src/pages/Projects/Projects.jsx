@@ -40,6 +40,17 @@ function Projects() {
       <ul className="projectList">
         <li className="project">
           <div className="image">
+            <a href="#/project/Skulpt"><img src={skulpt} style={{ "objectPosition": "center center" }} alt="" />
+            </a>
+          </div>
+          <div className="title">
+            <a href="#/project/Skulpt">SKULPT: Facial Reconstruction from Human Skull
+            </a>
+            <span className="time"><b>Research</b> &middot; CVPR workshop</span>
+          </div>
+        </li>
+        <li className="project">
+          <div className="image">
             <a href="#/project/MultiAgentCoordination">
               <img src={multiAgentCoordination} alt="Interpreting Multi-Agent Coordination" />
             </a>
@@ -60,35 +71,6 @@ function Projects() {
               Transcendent Contact: Expanding Creative Agency Through AI Hallucination
             </a>
             <span className="time"><b>ID503 Design Project</b> &middot; NeurIPS 2026 Creative AI Track</span>
-          </div>
-        </li>
-        <li className="project">
-          <div className="image">
-            <img src={employeeAiSkillsAssessment} alt="Illustration of an employee using an AI tool alongside an assessment checklist" />
-          </div>
-          <div className="title">
-            Workplace AI Skills Assessment
-            <span className="time"><b>Industry Project</b> &middot; Elice and Hyundai Motor Company</span>
-          </div>
-        </li>
-        <li className="project">
-          <div className="image">
-            <img src={futureEducationAiResearchCenter} alt="Illustration of a teacher and students using a tablet in a classroom" />
-          </div>
-          <div className="title">
-            Future Education AI Research Center (미래교육AI연구센터)
-            <span className="time"><b>Planned Collaboration</b> &middot; Daejeon Metropolitan Office of Education</span>
-          </div>
-        </li>
-        <li className="project">
-          <div className="image">
-            <a href="#/project/Skulpt"><img src={skulpt} style={{ "objectPosition": "center center" }} alt="" />
-            </a>
-          </div>
-          <div className="title">
-            <a href="#/project/Skulpt">SKULPT: Facial Reconstruction from Human Skull
-            </a>
-            <span className="time"><b>Research</b> &middot; CVPR workshop</span>
           </div>
         </li>
         <li className="project">
@@ -133,6 +115,24 @@ function Projects() {
           <div className="title">
             <a href="#/project/AnnoSketch">AnnoSketch: Collecting and Evaluating Human Sketches for MLLM-Assisted Chart Annotation</a>
             <span className="time"><b>Research</b> &middot; Data Visualization</span>
+          </div>
+        </li>
+        <li className="project">
+          <div className="image">
+            <img src={employeeAiSkillsAssessment} alt="Illustration of an employee using an AI tool alongside an assessment checklist" />
+          </div>
+          <div className="title">
+            Workplace AI Skills Assessment
+            <span className="time"><b>Industry Project</b> &middot; Elice and Hyundai Motor Company</span>
+          </div>
+        </li>
+        <li className="project">
+          <div className="image">
+            <img src={futureEducationAiResearchCenter} alt="Illustration of a teacher and students using a tablet in a classroom" />
+          </div>
+          <div className="title">
+            Future Education AI Research Center (미래교육AI연구센터)
+            <span className="time"><b>Planned Collaboration</b> &middot; Daejeon Metropolitan Office of Education</span>
           </div>
         </li>
       </ul>

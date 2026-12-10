@@ -18,6 +18,17 @@ function Courses() {
         </div>
       </div>
       <div className="">
+        <h3>ID40018 Data-Driven AI System Design
+          &nbsp;&nbsp;&nbsp;<a href="https://id40018.web.app/" target="_blank" rel="noreferrer">
+            <span className="year">2026 Fall</span></a>
+        </h3>
+        <p>
+          This course explores how to design and evaluate data-driven AI systems. Students learn how foundation models, retrieval, memory, AI agents, and multimodal inputs work together in a service. Through hands-on exercises and prototyping, they examine trade-offs in reliability, latency, cost, and user experience.
+        </p>
+        <p>
+          <a href="https://id40018.web.app/" target="_blank" rel="noreferrer">Course website, schedule, and assignments</a>
+        </p>
+
         <h3>ID503 Design Project 1
           &nbsp;&nbsp;&nbsp;<a href="https://www.notion.so/takyeon/ID503-Design-Project-I-7c59f9d47d944bf887ab0e3636d104f3" target="_blank" rel="noreferrer">
             <span className="year">2021 Spring, 2026 Spring</span></a>
