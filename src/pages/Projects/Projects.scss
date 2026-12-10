@@ -8,11 +8,98 @@
         text-align: center;
     }
 
+    .projectFilters {
+        margin: 1.5rem 0 0;
+        padding: 0 1rem;
+        font-size: 1.05rem;
+
+        .projectSearch {
+            margin-bottom: 1rem;
+        }
+
+        .projectResultCount {
+            margin: 1.5rem 0 0.75rem;
+            color: #747474;
+            font-size: 0.875em;
+            font-style: italic;
+            text-align: center;
+        }
+
+        .projectSearch, .projectFilterOptions {
+            display: flex;
+            flex-wrap: wrap;
+            align-items: center;
+            gap: 0.4rem 0.8rem;
+        }
+
+        .projectFilterOptions {
+            gap: 0.8rem 1.6rem;
+
+            .projectFilterAction {
+                color: #bbb;
+            }
+
+            button[aria-pressed="false"] {
+                color: #bbb;
+                text-decoration: line-through;
+            }
+        }
+
+        input {
+            flex: 1 1 15rem;
+            min-width: 0;
+            border: 0;
+            border-bottom: 1px solid #ccc;
+            padding: 0.4rem 0;
+            font: inherit;
+        }
+
+        button {
+            background: none;
+            border: 0;
+            padding: 0.15rem 0;
+            color: #747474;
+            font: inherit;
+            text-align: left;
+            cursor: pointer;
+        }
+
+        button[aria-pressed="true"] {
+            color: #000;
+            font-weight: 400;
+        }
+
+        .projectFilterRow {
+            display: grid;
+            grid-template-columns: minmax(0, 12rem) minmax(0, 1fr);
+            align-items: start;
+            gap: 0.75rem;
+            margin-top: 0.65rem;
+        }
+
+        .projectFilterLabel {
+            padding: 0.15rem 0;
+            color: inherit;
+            font-weight: 600;
+            text-transform: uppercase;
+        }
+
+        @media (max-width: 640px) {
+            .projectFilterRow {
+                grid-template-columns: minmax(0, 35%) minmax(0, 1fr);
+            }
+        }
+    }
+
+    .emptyProjects {
+        text-align: center;
+    }
+
     ul.projectList {
         margin-top: 1rem;
         display: grid;
         // grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
-        grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+        grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
         gap: 1.5rem;
         padding: 20px;
 
