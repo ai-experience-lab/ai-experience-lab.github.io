@@ -20,6 +20,30 @@ function Publications() {
         <ul className="publicationList">
           <li>
             <div className="bib-item">
+              <div className="title"><a href="#/project/STAT">STAT: AI-Powered Emergency Response Solution</a></div>
+              <div className="description">
+                Red Dot Award 2026 Winner — Design Concept, Service Design
+                <span className="acknowledgement"><FaAward className="award" aria-hidden="true" /></span>
+              </div>
+              <div className="authors">
+                Tak Yeon Lee, E Roon Kang, HyunSeung Moon, Hyun Lee, Jungwon Park, Yoonjae Oh, Hyeyeon Seo
+              </div>
+            </div>
+          </li>
+          <li>
+            <div className="bib-item">
+              <div className="title">
+                <a href="https://ifdesign.com/en/winner-ranking/project/wrighthere/764735" target="_blank" rel="noreferrer">WrightHere</a>
+              </div>
+              <div className="description">
+                iF Design Award · February 25, 2026
+                <span className="acknowledgement"><FaAward className="award" aria-hidden="true" /></span>
+              </div>
+              <div className="authors">Jaeryung Chung, Sohwi Son, Seon Gyeom Kim, Hunchul Kim, Tak Yeon Lee</div>
+            </div>
+          </li>
+          <li>
+            <div className="bib-item">
               <div className="title">
                 <a href="https://openreview.net/forum?id=h8ykpkojQt" target="_blank" rel="noreferrer">
                   Human-Grounded Representations for Neuro-Symbolic Monitoring of Multi-Agent Coordination
@@ -310,6 +334,18 @@ function Publications() {
         </ul>
         <div className="year">2024</div>
         <ul className="publicationList">
+          <li>
+            <div className="bib-item">
+              <div className="title">
+                <a href="https://ifdesign.com/en/winner-ranking/project/dear/616445" target="_blank" rel="noreferrer">Dear.</a>
+              </div>
+              <div className="description">
+                iF Design Award · February 28, 2024
+                <span className="acknowledgement"><FaAward className="award" aria-hidden="true" /></span>
+              </div>
+              <div className="authors">Heejae Bae, Nayeong Kim, Sehee Lee, Sojung Lee, Soongyu Jeong, Ju Hyeong Park, Tak Yeon Lee</div>
+            </div>
+          </li>
           <li>
             <div className="bib-item">
               <div className="title">

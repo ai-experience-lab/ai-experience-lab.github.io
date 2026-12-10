@@ -31,6 +31,7 @@ function ProjectMetadata({ project }) {
         ["Type of Funding", project.funding?.join(", ")],
         ["Clients & Collaborators", project.collaborators?.join(", ")],
         ["Publications", project.publications?.join(", ")],
+        ["Keywords", project.keywords.join(", ")],
         ["Start Year", project.startYear],
         ["End Year", project.endYear],
         ["Status", [project.isActive ? "Current" : "Past", project.statusNote].filter(Boolean).join(" · ")],

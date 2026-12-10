@@ -27,6 +27,7 @@ const projects = [
   {
     id: "Skulpt",
     title: "SKULPT: Facial Reconstruction from Human Skull",
+    keywords: ["Environment", "AI"],
     image: skulpt,
     cardLabel: "Research · CVPR workshop",
     funding: ["Individual Research"],
@@ -41,6 +42,7 @@ const projects = [
   {
     id: "MultiAgentCoordination",
     title: "Interpreting Multi-Agent Coordination Beyond Performance Metrics",
+    keywords: ["AI", "Design Methods"],
     image: multiAgentCoordination,
     cardLabel: "Research · NeurIPS 2026 Workshops",
     publications: ["NeurIPS 2026 IAB Workshop", "NeurIPS 2026 NEmo Workshop"],
@@ -53,6 +55,7 @@ const projects = [
   {
     id: "TranscendentContact",
     title: "Transcendent Contact: Expanding Creative Agency Through AI Hallucination",
+    keywords: ["Creativity", "Design Methods", "AI"],
     image: transcendentContact,
     cardLabel: "ID503 Design Project · NeurIPS 2026 Creative AI Track",
     funding: ["Class"],
@@ -67,6 +70,7 @@ const projects = [
   {
     id: "CarbonAccountingAgent",
     title: "Carbon Accounting Agent (탄소회계 에이전트)",
+    keywords: ["Environment", "AI"],
     image: carbonAccountingAgent,
     cardLabel: "Government-Funded R&D · 2PM Lab",
     funding: ["Government"],
@@ -79,6 +83,7 @@ const projects = [
   {
     id: "DohwaBim",
     title: "Evaluation Framework for Smart Farm Management",
+    keywords: ["Environment", "AI", "Design Methods"],
     image: dohwaGreenhouse,
     cardLabel: "Government-Funded R&D · Dohwa Engineering",
     funding: ["Government"],
@@ -92,6 +97,7 @@ const projects = [
   {
     id: "MasForDataVisualization",
     title: "Multi-Agent System for Data Visualization and Chart Captioning",
+    keywords: ["AI", "Data Visualization"],
     image: masAuthoringPipeline,
     cardLabel: "Research · Data Visualization",
     collaborators: ["Adobe Research"],
@@ -104,6 +110,7 @@ const projects = [
   {
     id: "AnnoSketch",
     title: "AnnoSketch: Collecting and Evaluating Human Sketches for MLLM-Assisted Chart Annotation",
+    keywords: ["Data Visualization", "Multimodal AI", "Creativity"],
     image: annoSketch,
     cardLabel: "Research · Data Visualization",
     startYear: 2026,
@@ -115,6 +122,7 @@ const projects = [
   {
     id: "WorkplaceAiSkillsAssessment",
     title: "Workplace AI Skills Assessment",
+    keywords: ["AI", "Education", "Design Methods"],
     image: employeeAiSkillsAssessment,
     cardLabel: "Industry Project · Elice and Hyundai Motor Company",
     funding: ["Industry"],
@@ -128,6 +136,7 @@ const projects = [
   {
     id: "FutureEducationAiResearchCenter",
     title: "Future Education AI Research Center (미래교육AI연구센터)",
+    keywords: ["Education"],
     image: futureEducationAiResearchCenter,
     cardLabel: "Planned Collaboration · Daejeon Metropolitan Office of Education",
     collaborators: ["Daejeon Metropolitan Office of Education"],
@@ -141,6 +150,7 @@ const projects = [
   {
     id: "STAT",
     title: "STAT: AI-Powered Emergency Response Solution",
+    keywords: ["Environment"],
     image: stat_cover,
     cardLabel: "UX Design · Reddot Award",
     publicationTypes: ["Design Awards"],
@@ -153,6 +163,7 @@ const projects = [
   {
     id: "Chart2Experience",
     title: "Chart-to-Experience: Benchmarking Multimodal LLMs for Predicting Experiential Impact of Charts",
+    keywords: ["Data Visualization", "Multimodal AI", "Design Methods"],
     image: chart2experience,
     cardLabel: "Research · IEEE PacificVis",
     publications: ["IEEE PacificVis 2025"],
@@ -165,6 +176,7 @@ const projects = [
   {
     id: "GroundedChart",
     title: "Grounded Generation of Embellished Bar Chart Ensuring Chart Integrity",
+    keywords: ["Data Visualization", "Creativity"],
     image: grounded,
     cardLabel: "Research · IEEE VIS",
     publications: ["IEEE VIS 2025"],
@@ -177,6 +189,7 @@ const projects = [
   {
     id: "InTalk",
     title: "InTalk: Voice-Enabled Chatbot for Medical Pre-Consultation",
+    keywords: ["Environment", "AI", "Multimodal AI"],
     image: intalk,
     cardLabel: "Research",
     collaborators: ["Sinchon Severance Hospital", "Asan Medical Center"],
@@ -188,6 +201,7 @@ const projects = [
   {
     id: "Lifegraphy",
     title: "Lifegraphy: Chatting with Virtual Customer Personas",
+    keywords: ["AI", "Design Methods"],
     image: lifegraphy,
     cardLabel: "Industry Project",
     funding: ["Industry"],
@@ -198,6 +212,7 @@ const projects = [
   {
     id: "Gaze2Prompt",
     title: "Gaze2Prompt: Turning Eye-Tracking Data into Visual Prompts for Multimodal LLMs",
+    keywords: ["Design Methods", "Multimodal AI", "AI"],
     image: gaze,
     cardLabel: "Research · Ubicomp Poster",
     publications: ["ACM UbiComp Companion 2025"],
@@ -209,6 +224,7 @@ const projects = [
   {
     id: "HistoChat",
     title: "HistoChat: Leveraging AI-Driven Historical Personas for Personalized and Engaging Middle School History Education",
+    keywords: ["Education", "AI"],
     image: histochat,
     cardLabel: "Research · CSCW full paper",
     publications: ["ACM CSCW 2025"],
@@ -221,6 +237,7 @@ const projects = [
   {
     id: "WrightHere",
     title: "WrightHere: Supporting Children's Creative Writing with AI-Infused Interactive 3D Environment",
+    keywords: ["Education", "Creativity", "Immersive Technology"],
     image: wrighthere,
     cardLabel: "Research · iF Award, CHI LbW",
     publications: ["ACM CHI 2025 Late-Breaking Work"],
@@ -233,6 +250,7 @@ const projects = [
   {
     id: "LIGS",
     title: "In the Cabin: LLM-infused Game System for Emergent Narrative",
+    keywords: ["Creativity", "Game"],
     image: LIGS,
     cardLabel: "Research · CHI LbW",
     publications: ["ACM CHI 2025 Late-Breaking Work"],
@@ -245,6 +263,7 @@ const projects = [
   {
     id: "IITP",
     title: "Data Visualization for Alleviating Stress of Emotional Labor Over the Phone",
+    keywords: ["Data Visualization", "AI", "Environment"],
     image: iitp,
     cardLabel: "Research · IITP",
     funding: ["Government"],
@@ -256,6 +275,7 @@ const projects = [
   {
     id: "Fush",
     title: "Future Home for Family",
+    keywords: ["Design Methods", "Environment"],
     image: fush,
     cardLabel: "UX Design",
     funding: ["Industry", "Class"],
@@ -267,6 +287,7 @@ const projects = [
   {
     id: "skully",
     title: "Interactive Gender Estimation of Human Skull",
+    keywords: ["Environment", "AI"],
     image: skully,
     cardLabel: "Research",
     funding: ["Government"],
@@ -278,6 +299,7 @@ const projects = [
   {
     id: "IDS",
     title: "AI-supported Tools for Authoring Immersive Data Storytelling",
+    keywords: ["Data Visualization", "Immersive Technology"],
     image: ids,
     cardLabel: "Research",
     funding: ["Industry"],
@@ -291,6 +313,7 @@ const projects = [
   {
     id: "Korail",
     title: "Interactive Dashboard for High-Speed Train Safety Management",
+    keywords: ["Data Visualization", "Environment"],
     image: korail,
     cardLabel: "UX Design",
     funding: ["Industry"],
@@ -302,6 +325,7 @@ const projects = [
   {
     id: "Maehwasoo",
     title: "MaeHwaSoo - Interactive Curriculum Explorer for College Students",
+    keywords: ["Data Visualization", "Education"],
     image: maehwasoo,
     cardLabel: "UX Design",
     funding: ["Lab"],

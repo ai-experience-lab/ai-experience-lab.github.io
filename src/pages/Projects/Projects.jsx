@@ -1,3 +1,4 @@
+import { useState } from "react";
 import { Link, useSearchParams } from "react-router-dom";
 import projects from "./projectCatalog";
 import "./Projects.scss";
@@ -14,6 +15,7 @@ function projectYears({ startYear, endYear, isActive }) {
 
 const filters = [
   { key: "status", label: "Status", values: (project) => [project.isActive ? "Current" : "Past"] },
+  { key: "year", label: "Period", values: projectYears },
   {
     key: "funding",
     label: "Fundings",
@@ -25,12 +27,23 @@ const filters = [
     label: "Publications",
     options: ["Papers", "Posters and Extended Abstracts", "Design Awards", "Exhibitions"],
     values: (project) => project.publicationTypes ?? [],
+    showCounts: true,
   },
-  { key: "year", label: "Period", values: projectYears },
-].map((filter) => ({
-  ...filter,
-  options: filter.options ?? [...new Set(projects.flatMap(filter.values))].sort(textSort),
-}));
+  { key: "keyword", label: "Keywords", values: (project) => project.keywords, showCounts: true },
+].map((filter) => {
+  const counts = new Map();
+  projects.forEach((project) => {
+    new Set(filter.values(project)).forEach((value) => {
+      counts.set(value, (counts.get(value) ?? 0) + 1);
+    });
+  });
+
+  return {
+    ...filter,
+    options: filter.options ?? [...counts.keys()].sort(textSort),
+    counts: filter.showCounts ? counts : null,
+  };
+});
 
 function ProjectList({ items, returnTo }) {
   if (!items.length) return null;
@@ -71,6 +84,7 @@ function ProjectList({ items, returnTo }) {
 }
 
 function Projects() {
+  const [filtersExpanded, setFiltersExpanded] = useState(false);
   const [searchParams, setSearchParams] = useSearchParams();
   const filterQuery = searchParams.toString();
   const query = searchParams.get("q") ?? "";
@@ -109,6 +123,18 @@ function Projects() {
     setSearchParams(next, { replace: true });
   }
 
+  function toggleFilterOption(key, option, selected, options) {
+    if (selected.length === options.length) {
+      updateFilter(key, [option], options);
+      return;
+    }
+
+    const nextSelection = selected.includes(option)
+      ? selected.filter((value) => value !== option)
+      : [...selected, option];
+    updateFilter(key, nextSelection, options);
+  }
+
   return (
     <div className="page projects">
       <div className="pageTitle">Projects</div>
@@ -133,33 +159,43 @@ function Projects() {
             </button>
           )}
         </div>
-        {selectedFilters.map(({ key, label, options, selected }) => (
-          <div className="projectFilterRow" role="group" aria-labelledby={`project-filter-${key}`} key={key}>
-            <span className="projectFilterLabel" id={`project-filter-${key}`}>{label}</span>
-            <div className="projectFilterOptions">
-              {options.map((option) => (
-                <button
-                  key={option}
-                  type="button"
-                  aria-pressed={selected.includes(option)}
-                  onClick={() => updateFilter(
-                    key,
-                    selected.includes(option) ? selected.filter((value) => value !== option) : [...selected, option],
-                    options
-                  )}
-                >
-                  {option}
+        <button
+          className="projectFilterToggle"
+          type="button"
+          aria-expanded={filtersExpanded}
+          aria-controls="project-filter-rows"
+          onClick={() => setFiltersExpanded((expanded) => !expanded)}
+        >
+          {filtersExpanded ? "Hide filters" : "Show filters"}
+        </button>
+        <div id="project-filter-rows" className="projectFilterRows" data-expanded={filtersExpanded}>
+          {selectedFilters.map(({ key, label, options, selected, counts }) => (
+            <div className="projectFilterRow" role="group" aria-labelledby={`project-filter-${key}`} key={key}>
+              <span className="projectFilterLabel" id={`project-filter-${key}`}>{label}</span>
+              <div className="projectFilterOptions">
+                {options.map((option) => (
+                  <button
+                    key={option}
+                    type="button"
+                    aria-pressed={selected.includes(option)}
+                    onClick={() => toggleFilterOption(key, option, selected, options)}
+                  >
+                    {option}
+                    {counts && (
+                      <span className="projectFilterCount"> ({counts.get(option) ?? 0})</span>
+                    )}
+                  </button>
+                ))}
+                <button className="projectFilterAction" type="button" aria-label={`Select all ${label} options`} onClick={() => updateFilter(key, options, options)}>
+                  +
                 </button>
-              ))}
-              <button className="projectFilterAction" type="button" aria-label={`Select all ${label} options`} onClick={() => updateFilter(key, options, options)}>
-                +
-              </button>
-              <button className="projectFilterAction" type="button" aria-label={`Deselect all ${label} options`} onClick={() => updateFilter(key, [], options)}>
-                −
-              </button>
+                <button className="projectFilterAction" type="button" aria-label={`Deselect all ${label} options`} onClick={() => updateFilter(key, [], options)}>
+                  −
+                </button>
+              </div>
             </div>
-          </div>
-        ))}
+          ))}
+        </div>
         <p className="projectResultCount" role="status">
           {matchingProjects.length} out of {projects.length} projects were shown
         </p>

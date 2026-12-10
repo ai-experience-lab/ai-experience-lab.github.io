@@ -39,6 +39,10 @@
                 color: #bbb;
             }
 
+            .projectFilterCount {
+                font-size: 0.72em;
+            }
+
             button[aria-pressed="false"] {
                 color: #bbb;
                 text-decoration: line-through;
@@ -84,7 +88,21 @@
             text-transform: uppercase;
         }
 
+        .projectFilterToggle {
+            display: none;
+        }
+
         @media (max-width: 640px) {
+            .projectFilterToggle {
+                display: inline-block;
+                color: #333;
+                font-weight: 600;
+            }
+
+            .projectFilterRows[data-expanded="false"] {
+                display: none;
+            }
+
             .projectFilterRow {
                 grid-template-columns: minmax(0, 35%) minmax(0, 1fr);
             }
