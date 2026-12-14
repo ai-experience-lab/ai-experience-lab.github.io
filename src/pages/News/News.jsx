@@ -11,6 +11,8 @@ import jaeyoungGradImg from "../../images/news_images/jaeyoung_graduation.png";
 import pokebowlImg1 from "../../images/news_images/pokebowl_1.jpg";
 import pokebowlImg2 from "../../images/news_images/pokebowl_2.jpg";
 import pokebowlImg3 from "../../images/news_images/pokebowl_3.jpg";
+import nemoAwardCertificate from "../../images/news_images/nemo-2026-award-certificate.jpg";
+import nemoAwardPhoto from "../../images/news_images/nemo-2026-award-photo.jpg";
 
 function News() {
   return (
@@ -19,6 +21,16 @@ function News() {
       <div className="halfColumn">
         <table className="newsTable">
           <tbody>
+            <tr>
+              <td className="newsDate">Dec. 2026</td>
+              <td>
+                Our paper <i>"Human-Grounded Representations for Neuro-Symbolic Monitoring of Multi-Agent Coordination"</i> received the <b>Best Poster Award</b> at the <a href="https://nemo.semantic.review/" target="_blank" rel="noreferrer"><b>NEmo Workshop</b></a> at NeurIPS 2026. Congratulations to Donggun Lee and Kyungyoon Jung!
+                <div className="newsImages large">
+                  <img src={nemoAwardCertificate} alt="NEmo Workshop Best Poster Award certificate" />
+                  <img src={nemoAwardPhoto} alt="Donggun Lee and Kyungyoon Jung holding the Best Poster Award certificate at NeurIPS 2026" />
+                </div>
+              </td>
+            </tr>
             <tr>
               <td className="newsDate">Dec. 2026</td>
               <td>

@@ -29,7 +29,7 @@ const filters = [
     values: (project) => project.publicationTypes ?? [],
     showCounts: true,
   },
-  { key: "keyword", label: "Keywords", values: (project) => project.keywords, showCounts: true },
+  { key: "keyword", label: "Subject", values: (project) => project.keywords, showCounts: true, sortByCount: true },
 ].map((filter) => {
   const counts = new Map();
   projects.forEach((project) => {
@@ -40,7 +40,10 @@ const filters = [
 
   return {
     ...filter,
-    options: filter.options ?? [...counts.keys()].sort(textSort),
+    options: filter.options ?? [...counts.keys()].sort((left, right) => {
+      const countDifference = filter.sortByCount ? counts.get(right) - counts.get(left) : 0;
+      return countDifference || textSort(left, right);
+    }),
     counts: filter.showCounts ? counts : null,
   };
 });

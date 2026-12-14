@@ -31,7 +31,7 @@ function ProjectMetadata({ project }) {
         ["Type of Funding", project.funding?.join(", ")],
         ["Clients & Collaborators", project.collaborators?.join(", ")],
         ["Publications", project.publications?.join(", ")],
-        ["Keywords", project.keywords.join(", ")],
+        ["Subject", project.keywords.join(", ")],
         ["Start Year", project.startYear],
         ["End Year", project.endYear],
         ["Status", [project.isActive ? "Current" : "Past", project.statusNote].filter(Boolean).join(" · ")],
@@ -59,11 +59,13 @@ function ProjectOverview({ project }) {
                 <div className="Title">{project.title}</div>
                 <p>{project.summary}</p>
             </div>
-            <div className="MainContent">
-                <div className="ImageBox">
-                    <img src={project.image} alt={project.imageAlt} />
+            {!project.hideDetailImage && (
+                <div className="MainContent">
+                    <div className="ImageBox">
+                        <img src={project.image} alt={project.imageAlt} />
+                    </div>
                 </div>
-            </div>
+            )}
         </div>
     );
 }

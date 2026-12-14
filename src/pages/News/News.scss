@@ -87,6 +87,16 @@
                         max-width: calc(50% - 5px);
                     }
                 }
+
+                &.large {
+                    align-items: flex-start;
+
+                    img {
+                        max-width: calc(50% - 5px);
+                        max-height: 280px;
+                        object-fit: contain;
+                    }
+                }
             }
 
             .newsEmbed {

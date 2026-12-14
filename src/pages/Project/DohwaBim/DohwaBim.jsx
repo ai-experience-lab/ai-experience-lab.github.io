@@ -1,5 +1,3 @@
-import buildingInformationManagement from "../../../images/project_photo/building-information-management.jpg";
-
 function DohwaBim() {
   return (
     <div className="ProjectContent">
@@ -13,10 +11,6 @@ function DohwaBim() {
       </div>
 
       <div className="MainContent">
-        <div className="ImageBox">
-          <img src={buildingInformationManagement} alt="Concept illustration of a building information model showing structural and mechanical systems" />
-        </div>
-
         <div className="halfColumn">
           <h3>Government R&amp;D Project</h3>
           <p>

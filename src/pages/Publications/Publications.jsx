@@ -50,7 +50,8 @@ function Publications() {
                 </a>
               </div>
               <div className="description">
-                NEmo Workshop @ NeurIPS 2026
+                Best Poster Award @ NEmo Workshop, NeurIPS 2026
+                <span className="acknowledgement"><FaAward className="award" aria-hidden="true" /></span>
               </div>
               <div className="authors">
                 <em><a href="https://openreview.net/profile?id=~Donggun_Lee4" target="_blank" rel="noreferrer">Donggun Lee</a></em>, <a href="https://openreview.net/profile?id=~Kyungyoon_Jung1" target="_blank" rel="noreferrer">Kyungyoon Jung</a>, <em><a href="https://openreview.net/profile?id=~Hyun_Seung_Moon1" target="_blank" rel="noreferrer">Hyun Seung Moon</a></em>, <em><a href="https://openreview.net/profile?id=~Jaywoong_Jeong1" target="_blank" rel="noreferrer">Jaywoong Jeong</a></em>, <a href="https://openreview.net/profile?id=~Eunji_Shin2" target="_blank" rel="noreferrer">Eunji Shin</a>, <em><a href="https://openreview.net/profile?id=~Seon_Gyeom_Kim1" target="_blank" rel="noreferrer">Seon Gyeom Kim</a></em>, <a href="https://openreview.net/profile?id=~SeongWon_Hong1" target="_blank" rel="noreferrer">SeongWon Hong</a>, <a href="https://openreview.net/profile?id=~Juho_Kim2" target="_blank" rel="noreferrer">Juho Kim</a>, and <em><a href="https://openreview.net/profile?id=~Tak_Yeon_Lee1" target="_blank" rel="noreferrer">Tak Yeon Lee</a></em>
@@ -65,7 +66,7 @@ function Publications() {
                 </a>
               </div>
               <div className="description">
-                1st Workshop on Interpreting Agent Behavior (IAB) @ NeurIPS 2026
+                1st Workshop on Interpreting Agent Behavior (IAB) @ NeurIPS 2026 · Top-8 (oral presentation) out of 128 posters
               </div>
               <div className="authors">
                 <a href="https://openreview.net/profile?id=~Kyungyoon_Jung1" target="_blank" rel="noreferrer">Kyungyoon Jung</a>, <em><a href="https://openreview.net/profile?id=~Donggun_Lee4" target="_blank" rel="noreferrer">Donggun Lee</a></em>, <em><a href="https://openreview.net/profile?id=~Hyun_Seung_Moon1" target="_blank" rel="noreferrer">Hyun Seung Moon</a></em>, <a href="https://openreview.net/profile?id=~Eunji_Shin2" target="_blank" rel="noreferrer">Eunji Shin</a>, <em><a href="https://openreview.net/profile?id=~Seon_Gyeom_Kim1" target="_blank" rel="noreferrer">Seon Gyeom Kim</a></em>, <a href="https://openreview.net/profile?id=~SeongWon_Hong1" target="_blank" rel="noreferrer">SeongWon Hong</a>, <a href="https://openreview.net/profile?id=~Juho_Kim2" target="_blank" rel="noreferrer">Juho Kim</a>, and <em><a href="https://openreview.net/profile?id=~Tak_Yeon_Lee1" target="_blank" rel="noreferrer">Tak Yeon Lee</a></em>
@@ -175,7 +176,7 @@ function Publications() {
                 </a>
               </div>
               <div className="description">
-                Poster @ CHI 2026
+                Late-Breaking-Work @ CHI 2026
               </div>
               <div className="authors">
                 <em>Hyun Lee</em>, <em>Yoonjae Oh</em>, <em>Hyun Seung Moon</em>, and <em>Tak Yeon Lee</em>
