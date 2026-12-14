@@ -10,7 +10,7 @@ function MultiAgentCoordination() {
         <div className="Date">
           <div className="ProjectDateTitle">2026</div>
         </div>
-        <div className="Remarks">NeurIPS Workshops - IAB, NEmo</div>
+        <div className="Remarks">NeurIPS 2026 Workshops · IAB and NEmo (Best Poster Award)</div>
         <div className="Title">Interpreting Multi-Agent Coordination</div>
         <div className="Subtitle">Understanding how people make sense of collaboration beyond performance metrics</div>
         <div className="Researchers">
@@ -70,7 +70,7 @@ function MultiAgentCoordination() {
         <div className="halfColumn">
           <h3>Workshop Papers</h3>
           <ul>
-            <li><i>Human-Grounded Representations for Neuro-Symbolic Monitoring of Multi-Agent Coordination</i>, accepted to the NEmo Workshop at NeurIPS 2026.</li>
+            <li><i>Human-Grounded Representations for Neuro-Symbolic Monitoring of Multi-Agent Coordination</i> received the <strong>Best Poster Award</strong> at the NEmo Workshop at NeurIPS 2026.</li>
             <li><i>Same Behavior, Different Feedback: Interpreting Multi-Agent Coordination Beyond Performance Metrics</i>, accepted to the 1st Workshop on Interpreting Agent Behavior (IAB) at NeurIPS 2026.</li>
           </ul>
         </div>

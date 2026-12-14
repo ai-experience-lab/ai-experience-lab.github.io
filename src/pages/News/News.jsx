@@ -13,6 +13,8 @@ import pokebowlImg2 from "../../images/news_images/pokebowl_2.jpg";
 import pokebowlImg3 from "../../images/news_images/pokebowl_3.jpg";
 import nemoAwardCertificate from "../../images/news_images/nemo-2026-award-certificate.jpg";
 import nemoAwardPhoto from "../../images/news_images/nemo-2026-award-photo.jpg";
+import seongyeomCelebration from "../../images/news_images/seongyeom-phd-celebration.jpg";
+import seongyeomGroup from "../../images/news_images/seongyeom-phd-group.jpg";
 
 function News() {
   return (
@@ -35,6 +37,10 @@ function News() {
               <td className="newsDate">Dec. 2026</td>
               <td>
                 <b>SeonGyeom Kim</b> successfully defended his PhD thesis, <i>Understanding the Application of Generative AI for Communicative Data Visualization</i>. Congratulations, SeonGyeom!
+                <div className="newsImages large">
+                  <img src={seongyeomCelebration} alt="SeonGyeom Kim celebrating with a cake after his PhD defense" />
+                  <img src={seongyeomGroup} alt="SeonGyeom Kim holding flowers in a group photo after his PhD defense" />
+                </div>
               </td>
             </tr>
             <tr>
